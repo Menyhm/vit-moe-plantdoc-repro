@@ -1,0 +1,5 @@
+,accuracy,accuracy,accuracy,macro_f1,macro_f1,macro_f1,auprc_macro_ovr,auprc_macro_ovr,auprc_macro_ovr
+,mean,std,count,mean,std,count,mean,std,count
+method,,,,,,,,,
+color,0.43088467614533965,,1,0.3804887653157948,,1,0.4065820723824774,,1
+none,0.353870458135861,,1,0.32636168302049534,,1,0.37071672689471313,,1

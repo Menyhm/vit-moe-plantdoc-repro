@@ -1,0 +1,14 @@
+{
+  "n_images": 2532,
+  "accuracy": 0.43088467614533965,
+  "macro_f1": 0.3804887653157948,
+  "weighted_f1": 0.4045224176940726,
+  "macro_precision": 0.4622120169870689,
+  "macro_recall": 0.4020065990220026,
+  "auprc_macro_ovr": 0.4065820723824774,
+  "n_preds_outside_28": 0,
+  "run": "color_seed42",
+  "best_epoch": 12,
+  "best_val_acc": 0.9785714285714285,
+  "train_minutes": 46.3
+}

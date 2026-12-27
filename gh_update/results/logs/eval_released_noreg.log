@@ -1,0 +1,15 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798403386.458357     161 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Fast image processor class <class 'transformers.models.vit.image_processing_vit_fast.ViTImageProcessorFast'> is available for this model. Using slow image processor class. To use the fast image processor class set `use_fast=True`.
+checkpoint structure: {"n_experts": 10, "top_k": 3, "hidden_dim": 512, "n_outputs": 38, "missing_keys": [], "unexpected_keys": []}
+{
+  "n_images": 2532,
+  "accuracy": 0.6062401263823065,
+  "macro_f1": 0.5114757743504302,
+  "weighted_f1": 0.5570417451666747,
+  "macro_precision": 0.5355436456896847,
+  "macro_recall": 0.5572254604039417,
+  "auprc_macro_ovr": 0.5747870523441544,
+  "n_preds_outside_28": 0,
+  "eval_seconds": 54.7
+}

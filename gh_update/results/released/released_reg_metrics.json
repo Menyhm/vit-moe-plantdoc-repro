@@ -1,0 +1,19 @@
+{
+  "n_images": 2532,
+  "accuracy": 0.6753554502369669,
+  "macro_f1": 0.5907732496209445,
+  "weighted_f1": 0.6187223522225059,
+  "macro_precision": 0.602051395155498,
+  "macro_recall": 0.6408578324230753,
+  "auprc_macro_ovr": 0.6613635682642577,
+  "n_preds_outside_28": 0,
+  "checkpoint_info": {
+    "n_experts": 10,
+    "top_k": 3,
+    "hidden_dim": 512,
+    "n_outputs": 38,
+    "missing_keys": [],
+    "unexpected_keys": []
+  },
+  "eval_seconds": 54.0
+}
